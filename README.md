@@ -192,9 +192,7 @@ Please respect YouTube's Terms of Service and only download content you have rig
 - CLI arguments instead of input()
 - GUI (Streamlit)
 - Audio-only mode
-- Progress bar enhancement
-- Docker support
-
+  
 ---
 
 ## 👨‍💻 Author
