@@ -1,0 +1,2 @@
+brew install deno
+brew install ffmpeg
